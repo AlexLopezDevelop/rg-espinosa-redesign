@@ -1,0 +1,423 @@
+/* ============================================
+   TEAM PAGE STYLES
+   R&G Espinosa
+   ============================================ */
+
+/* Team Stats */
+.team-stats {
+    padding: var(--space-12) 0;
+    background: var(--color-white);
+    border-bottom: 1px solid var(--color-gray-100);
+}
+
+.team-stats-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 var(--space-6);
+    display: flex;
+    justify-content: center;
+    gap: var(--space-16);
+}
+
+.team-stat {
+    text-align: center;
+}
+
+.team-stat-number {
+    display: block;
+    font-size: var(--text-4xl);
+    font-weight: 800;
+    color: var(--color-blue);
+}
+
+.team-stat-label {
+    font-size: var(--text-sm);
+    color: var(--color-gray-600);
+}
+
+/* Team Filter */
+.team-filter {
+    padding: var(--space-8) 0;
+    background: var(--color-gray-50);
+    position: sticky;
+    top: 72px;
+    z-index: 100;
+}
+
+.team-filter-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 var(--space-6);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+}
+
+.filter-tabs {
+    display: flex;
+    gap: var(--space-2);
+    overflow-x: auto;
+    padding-bottom: var(--space-2);
+}
+
+.filter-tab {
+    padding: var(--space-2) var(--space-4);
+    font-family: var(--font-family);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--color-gray-600);
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-200);
+    border-radius: var(--radius-full);
+    cursor: pointer;
+    white-space: nowrap;
+    transition: all var(--transition-fast);
+}
+
+.filter-tab:hover {
+    border-color: var(--color-blue);
+    color: var(--color-blue);
+}
+
+.filter-tab.active {
+    background: var(--color-blue);
+    border-color: var(--color-blue);
+    color: var(--color-white);
+}
+
+.filter-search {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-4);
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-200);
+    border-radius: var(--radius-full);
+}
+
+.filter-search svg {
+    color: var(--color-gray-400);
+}
+
+.search-input {
+    border: none;
+    outline: none;
+    font-family: var(--font-family);
+    font-size: var(--text-sm);
+    width: 200px;
+}
+
+.search-input::placeholder {
+    color: var(--color-gray-400);
+}
+
+/* Leadership Section */
+.team-leadership {
+    padding: var(--space-24) 0;
+    background: var(--color-white);
+}
+
+.team-leadership-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 var(--space-6);
+}
+
+.leadership-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-8);
+    margin-top: var(--space-12);
+}
+
+.leader-card-large {
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-100);
+    border-radius: var(--radius-2xl);
+    overflow: hidden;
+    transition: all var(--transition-base);
+}
+
+.leader-card-large:hover {
+    border-color: var(--color-gray-200);
+    box-shadow: var(--shadow-lg);
+}
+
+.leader-image-large {
+    height: 200px;
+    background: linear-gradient(135deg, var(--color-navy) 0%, var(--color-blue) 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.leader-placeholder-large {
+    width: 100px;
+    height: 100px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--text-3xl);
+    font-weight: 700;
+    color: var(--color-white);
+}
+
+.leader-content {
+    padding: var(--space-6);
+}
+
+.leader-name-large {
+    font-size: var(--text-xl);
+    font-weight: 700;
+    color: var(--color-navy);
+    margin-bottom: var(--space-1);
+}
+
+.leader-title-large {
+    display: block;
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--color-blue);
+    margin-bottom: var(--space-4);
+}
+
+.leader-bio-large {
+    font-size: var(--text-sm);
+    color: var(--color-gray-600);
+    line-height: 1.7;
+    margin-bottom: var(--space-4);
+}
+
+.leader-expertise {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    margin-bottom: var(--space-4);
+}
+
+.expertise-tag {
+    font-size: var(--text-xs);
+    color: var(--color-gray-600);
+    background: var(--color-gray-100);
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--radius-sm);
+}
+
+.leader-linkedin-large {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-2);
+    font-size: var(--text-sm);
+    font-weight: 500;
+    color: var(--color-blue);
+    transition: color var(--transition-fast);
+}
+
+.leader-linkedin-large:hover {
+    color: var(--color-navy);
+}
+
+/* Team Grid Section */
+.team-grid-section {
+    padding: var(--space-24) 0;
+    background: var(--color-gray-50);
+}
+
+.team-grid-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 var(--space-6);
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-6);
+    margin-top: var(--space-12);
+}
+
+.team-member {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-100);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    text-align: center;
+    position: relative;
+    transition: all var(--transition-base);
+}
+
+.team-member:hover {
+    border-color: var(--color-gray-200);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+.member-image {
+    margin-bottom: var(--space-4);
+}
+
+.member-placeholder {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, var(--color-blue) 0%, var(--color-cyan) 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--text-xl);
+    font-weight: 700;
+    color: var(--color-white);
+}
+
+.member-info {
+    flex: 1;
+}
+
+.member-name {
+    font-size: var(--text-base);
+    font-weight: 600;
+    color: var(--color-navy);
+    margin-bottom: var(--space-1);
+}
+
+.member-title {
+    display: block;
+    font-size: var(--text-sm);
+    color: var(--color-gray-600);
+    margin-bottom: var(--space-1);
+}
+
+.member-location {
+    display: block;
+    font-size: var(--text-xs);
+    color: var(--color-blue);
+}
+
+.member-linkedin {
+    position: absolute;
+    top: var(--space-4);
+    right: var(--space-4);
+    width: 32px;
+    height: 32px;
+    background: var(--color-gray-100);
+    border-radius: var(--radius-md);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-gray-500);
+    opacity: 0;
+    transition: all var(--transition-fast);
+}
+
+.team-member:hover .member-linkedin {
+    opacity: 1;
+}
+
+.member-linkedin:hover {
+    background: var(--color-blue);
+    color: var(--color-white);
+}
+
+/* Pagination */
+.team-pagination {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-4);
+    margin-top: var(--space-12);
+}
+
+.pagination-info {
+    font-size: var(--text-sm);
+    color: var(--color-gray-500);
+}
+
+/* Team CTA */
+.team-cta {
+    padding: var(--space-20) 0;
+    background: linear-gradient(135deg, var(--color-blue) 0%, var(--color-navy) 100%);
+}
+
+.team-cta-container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 var(--space-6);
+    text-align: center;
+}
+
+.team-cta-title {
+    font-size: var(--text-3xl);
+    font-weight: 800;
+    color: var(--color-white);
+    margin-bottom: var(--space-4);
+}
+
+.team-cta-description {
+    font-size: var(--text-lg);
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: var(--space-8);
+}
+
+.team-cta-buttons {
+    display: flex;
+    gap: var(--space-4);
+    justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .team-stats-container {
+        gap: var(--space-8);
+    }
+
+    .leadership-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .team-stats-container {
+        flex-wrap: wrap;
+        gap: var(--space-6);
+    }
+
+    .team-stat {
+        width: calc(50% - var(--space-3));
+    }
+
+    .team-filter-container {
+        flex-direction: column;
+    }
+
+    .filter-search {
+        width: 100%;
+    }
+
+    .search-input {
+        width: 100%;
+    }
+
+    .team-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .team-cta-buttons {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
+    .team-grid {
+        grid-template-columns: 1fr;
+    }
+}

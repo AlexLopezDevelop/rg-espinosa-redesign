@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>R&G Espinosa - International Adjusters | Homepage Redesign</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <svg width="180" height="40" viewBox="0 0 180 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect width="40" height="40" rx="8" fill="url(#logo-gradient)"/>
+                    <path d="M12 12L20 28L28 12" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                    <text x="50" y="26" fill="#051A2D" font-family="Inter" font-weight="700" font-size="18">R&G Espinosa</text>
+                    <defs>
+                        <linearGradient id="logo-gradient" x1="0" y1="0" x2="40" y2="40">
+                            <stop offset="0%" stop-color="#004E99"/>
+                            <stop offset="50%" stop-color="#22A9FF"/>
+                            <stop offset="100%" stop-color="#FFB703"/>
+                        </linearGradient>
+                    </defs>
+                </svg>
+            </div>
+            <nav class="nav">
+                <a href="about.html" class="nav-link">About</a>
+                <a href="services.html" class="nav-link">Services</a>
+                <a href="team.html" class="nav-link">Our Team</a>
+                <a href="locations.html" class="nav-link">Locations</a>
+                <a href="contact.html" class="nav-link">Contact</a>
+                <a href="careers.html" class="nav-link">Careers</a>
+            </nav>
+            <a href="#" class="btn btn-primary">Report a Claim</a>
+        </div>
+    </header>
+
+    <!-- Hero Section - Split Layout -->
+    <section class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">International Insurance Adjusters</span>
+                <h1 class="hero-title">
+                    Your Partner in<br>
+                    <span class="gradient-text">Claims Resolution</span>
+                </h1>
+                <p class="hero-description">
+                    We combine local expertise across the Americas with international
+                    standards to resolve your claims efficiently, transparently, and
+                    with the professionalism you deserve.
+                </p>
+                <div class="hero-ctas">
+                    <a href="#" class="btn btn-primary btn-lg">Get a Quote</a>
+                    <a href="#" class="btn btn-secondary btn-lg">Our Services</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">20+</span>
+                        <span class="stat-label">Years Experience</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">13+</span>
+                        <span class="stat-label">Global Offices</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">64+</span>
+                        <span class="stat-label">Expert Adjusters</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">5K+</span>
+                        <span class="stat-label">Claims Resolved</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-image-container">
+                    <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?w=800&h=600&fit=crop" alt="Professional team of insurance adjusters collaborating in modern office" class="hero-image" style="width: 100%; height: 100%; object-fit: cover; border-radius: 24px;">
+                    <div class="floating-card card-1">
+                        <div class="floating-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <div class="floating-text">
+                            <span class="floating-title">ISO 27001</span>
+                            <span class="floating-subtitle">Certified</span>
+                        </div>
+                    </div>
+                    <div class="floating-card card-2">
+                        <div class="floating-icon orange">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                        </div>
+                        <div class="floating-text">
+                            <span class="floating-title">&lt;24h</span>
+                            <span class="floating-subtitle">Response Time</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clients Logo Bar -->
+    <section class="clients-bar">
+        <div class="clients-container">
+            <span class="clients-label">Trusted by leading insurers worldwide</span>
+            <div class="clients-logos">
+                <div class="client-logo">AIG</div>
+                <div class="client-logo">AXA</div>
+                <div class="client-logo">CHUBB</div>
+                <div class="client-logo">Allianz</div>
+                <div class="client-logo">Munich Re</div>
+                <div class="client-logo">QBE</div>
+                <div class="client-logo">Swiss Re</div>
+                <div class="client-logo">Zurich</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section - Asymmetric Layout -->
+    <section class="services">
+        <div class="services-container">
+            <div class="section-header">
+                <span class="section-badge">Our Expertise</span>
+                <h2 class="section-title">Specialized Claims Adjusting Services</h2>
+                <p class="section-description">
+                    Four specialized divisions delivering comprehensive claims management
+                    across all major insurance lines.
+                </p>
+            </div>
+
+            <div class="services-grid">
+                <!-- Main Service - Property & Engineering -->
+                <div class="service-card service-card-featured">
+                    <div class="service-image">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&h=400&fit=crop" alt="Modern commercial building - Property and Engineering claims" style="width: 100%; height: 100%; object-fit: cover; border-radius: 16px;">
+                    </div>
+                    <div class="service-content">
+                        <span class="service-badge">Core Division</span>
+                        <h3 class="service-title">Property & Engineering</h3>
+                        <p class="service-description">
+                            Comprehensive damage assessment and policy analysis for commercial
+                            and residential properties. Our expert network handles complex claims
+                            with precision and transparency.
+                        </p>
+                        <ul class="service-features">
+                            <li>Damage Assessment & Quantification</li>
+                            <li>Policy Coverage Analysis</li>
+                            <li>Expert Network Coordination</li>
+                            <li>Forensic Investigation</li>
+                        </ul>
+                        <a href="#" class="service-link">
+                            Learn More
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Secondary Services -->
+                <div class="service-card">
+                    <div class="service-icon blue">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Financial Lines & Casualty</h3>
+                    <p class="service-description">
+                        Expert handling of BBB, Cyber, Professional Indemnity, D&O,
+                        and General Liability claims.
+                    </p>
+                    <div class="service-tags">
+                        <span class="tag">Cyber</span>
+                        <span class="tag">D&O</span>
+                        <span class="tag">PI</span>
+                    </div>
+                    <a href="#" class="service-link">
+                        View Details
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon cyan">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Energy & Government</h3>
+                    <p class="service-description">
+                        Specialized unit for Oil & Gas, renewable energy, and
+                        government account claims with 20+ years experience.
+                    </p>
+                    <div class="service-tags">
+                        <span class="tag">Oil & Gas</span>
+                        <span class="tag">Renewables</span>
+                    </div>
+                    <a href="#" class="service-link">
+                        View Details
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- HIRU - Special Highlight -->
+                <div class="service-card service-card-hiru">
+                    <div class="hiru-badge">Exclusive Unit</div>
+                    <div class="service-icon orange">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">HIRU - Hospitality Industry</h3>
+                    <p class="service-description">
+                        Dedicated unit based in Cancún specializing in hotel and resort
+                        claims. 24/7 response across Latin America's tourism sector.
+                    </p>
+                    <div class="hiru-features">
+                        <div class="hiru-feature">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                            </svg>
+                            Based in Cancún
+                        </div>
+                        <div class="hiru-feature">
+                            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                            </svg>
+                            24/7 Response
+                        </div>
+                    </div>
+                    <a href="#" class="service-link orange">
+                        Explore HIRU
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M17 8l4 4m0 0l-4 4m4-4H3"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process">
+        <div class="process-container">
+            <div class="section-header centered">
+                <span class="section-badge">Our Approach</span>
+                <h2 class="section-title">How We Handle Your Claims</h2>
+                <p class="section-description">
+                    A structured, transparent process that keeps you informed at every step.
+                </p>
+            </div>
+
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="step-number">01</div>
+                    <div class="step-content">
+                        <h4 class="step-title">Initial Response</h4>
+                        <p class="step-description">
+                            Immediate acknowledgment and assignment of dedicated adjuster
+                            within 24 hours.
+                        </p>
+                    </div>
+                </div>
+                <div class="process-connector"></div>
+                <div class="process-step">
+                    <div class="step-number">02</div>
+                    <div class="step-content">
+                        <h4 class="step-title">Site Investigation</h4>
+                        <p class="step-description">
+                            Thorough on-site assessment, documentation, and evidence
+                            collection by local experts.
+                        </p>
+                    </div>
+                </div>
+                <div class="process-connector"></div>
+                <div class="process-step">
+                    <div class="step-number">03</div>
+                    <div class="step-content">
+                        <h4 class="step-title">Analysis & Report</h4>
+                        <p class="step-description">
+                            Detailed coverage analysis, loss quantification, and
+                            comprehensive reporting.
+                        </p>
+                    </div>
+                </div>
+                <div class="process-connector"></div>
+                <div class="process-step">
+                    <div class="step-number">04</div>
+                    <div class="step-content">
+                        <h4 class="step-title">Resolution</h4>
+                        <p class="step-description">
+                            Final recommendations and support through claim settlement
+                            and closure.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Global Presence Section -->
+    <section class="presence">
+        <div class="presence-container">
+            <div class="presence-content">
+                <span class="section-badge">Our Reach</span>
+                <h2 class="section-title">Strategic Presence Across the Americas</h2>
+                <p class="section-description">
+                    With 13+ offices strategically located throughout the Americas and Europe,
+                    we're always close to where you need us. Local expertise, international standards.
+                </p>
+                <div class="presence-highlights">
+                    <div class="presence-highlight">
+                        <div class="highlight-icon">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 21h18M3 10h18M3 7l9-4 9 4M4 10h16v11H4V10z"/>
+                            </svg>
+                        </div>
+                        <div class="highlight-text">
+                            <span class="highlight-title">Miami, FL</span>
+                            <span class="highlight-subtitle">Corporate Headquarters</span>
+                        </div>
+                    </div>
+                    <div class="presence-highlight">
+                        <div class="highlight-icon orange">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                            </svg>
+                        </div>
+                        <div class="highlight-text">
+                            <span class="highlight-title">Cancún, MX</span>
+                            <span class="highlight-subtitle">HIRU Operations Center</span>
+                        </div>
+                    </div>
+                </div>
+                <a href="#" class="btn btn-secondary">View All Locations</a>
+            </div>
+            <div class="presence-map">
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <div class="map-dots">
+                            <div class="map-dot dot-miami" data-city="Miami">
+                                <span class="dot-label">Miami HQ</span>
+                            </div>
+                            <div class="map-dot dot-mexico" data-city="Mexico City">
+                                <span class="dot-label">Mexico City</span>
+                            </div>
+                            <div class="map-dot dot-cancun" data-city="Cancún">
+                                <span class="dot-label">Cancún</span>
+                            </div>
+                            <div class="map-dot dot-bogota" data-city="Bogotá">
+                                <span class="dot-label">Bogotá</span>
+                            </div>
+                            <div class="map-dot dot-quito" data-city="Quito">
+                                <span class="dot-label">Quito</span>
+                            </div>
+                            <div class="map-dot dot-lima" data-city="Lima">
+                                <span class="dot-label">Lima</span>
+                            </div>
+                            <div class="map-dot dot-london" data-city="London">
+                                <span class="dot-label">London</span>
+                            </div>
+                        </div>
+                        <svg class="map-outline" viewBox="0 0 400 300" fill="none">
+                            <!-- Simplified Americas outline -->
+                            <path d="M150 20 L180 40 L200 80 L190 120 L210 160 L200 200 L180 240 L160 280 L140 260 L120 200 L100 160 L110 120 L130 80 L150 20Z"
+                                  fill="#E8F4FD" stroke="#004E99" stroke-width="1" opacity="0.5"/>
+                            <!-- Europe hint -->
+                            <path d="M320 60 L340 80 L330 100 L310 90 L320 60Z"
+                                  fill="#E8F4FD" stroke="#004E99" stroke-width="1" opacity="0.3"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Excellence Section -->
+    <section class="excellence">
+        <div class="excellence-container">
+            <div class="section-header centered light">
+                <span class="section-badge light">Why Choose Us</span>
+                <h2 class="section-title">Excellence in Every Claim</h2>
+            </div>
+
+            <div class="excellence-grid">
+                <div class="excellence-card">
+                    <div class="excellence-number">98%</div>
+                    <div class="excellence-label">Client Retention Rate</div>
+                    <p class="excellence-description">
+                        Our clients return because we deliver results with integrity
+                        and professionalism.
+                    </p>
+                </div>
+                <div class="excellence-card">
+                    <div class="excellence-number">&lt;24h</div>
+                    <div class="excellence-label">Average Response Time</div>
+                    <p class="excellence-description">
+                        Fast initial response ensures your claim is addressed promptly
+                        and efficiently.
+                    </p>
+                </div>
+                <div class="excellence-card">
+                    <div class="excellence-number">$2B+</div>
+                    <div class="excellence-label">Claims Managed</div>
+                    <p class="excellence-description">
+                        Extensive experience handling claims of all sizes and
+                        complexity levels.
+                    </p>
+                </div>
+            </div>
+
+            <div class="certifications">
+                <span class="cert-label">Accredited & Certified</span>
+                <div class="cert-logos">
+                    <div class="cert-item">
+                        <span class="cert-name">ISO 27001:2022</span>
+                        <span class="cert-desc">Information Security</span>
+                    </div>
+                    <div class="cert-item">
+                        <span class="cert-name">CILA</span>
+                        <span class="cert-desc">Member</span>
+                    </div>
+                    <div class="cert-item">
+                        <span class="cert-name">AICLA</span>
+                        <span class="cert-desc">Certified</span>
+                    </div>
+                    <div class="cert-item">
+                        <span class="cert-name">IBA</span>
+                        <span class="cert-desc">Network</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta">
+        <div class="cta-container">
+            <div class="cta-content">
+                <h2 class="cta-title">Need to Report a Claim?</h2>
+                <p class="cta-description">
+                    Our team is ready to assist you 24/7. Get in touch and experience
+                    the R&G Espinosa difference.
+                </p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-white btn-lg">Report a Claim</a>
+                    <a href="#" class="btn btn-outline-white btn-lg">Contact Us</a>
+                    <a href="#" class="btn btn-ghost-white btn-lg">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                        Download Brochure
+                    </a>
+                </div>
+            </div>
+            <div class="cta-contact">
+                <span class="cta-contact-label">Or call us directly:</span>
+                <div class="cta-phones">
+                    <a href="tel:+17865395217" class="phone-link">
+                        <span class="phone-flag">US</span>
+                        +1 786 539 5217
+                    </a>
+                    <a href="tel:+525524570874" class="phone-link">
+                        <span class="phone-flag">MX</span>
+                        +52 55 2457 0874
+                    </a>
+                    <a href="tel:+442037134567" class="phone-link">
+                        <span class="phone-flag">UK</span>
+                        +44 203 713 4567
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-main">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <svg width="160" height="36" viewBox="0 0 180 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <rect width="36" height="36" rx="8" fill="url(#footer-logo-gradient)"/>
+                            <path d="M10 10L18 26L26 10" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <text x="46" y="24" fill="white" font-family="Inter" font-weight="700" font-size="16">R&G Espinosa</text>
+                            <defs>
+                                <linearGradient id="footer-logo-gradient" x1="0" y1="0" x2="36" y2="36">
+                                    <stop offset="0%" stop-color="#004E99"/>
+                                    <stop offset="50%" stop-color="#22A9FF"/>
+                                    <stop offset="100%" stop-color="#FFB703"/>
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <p class="footer-description">
+                        International insurance adjusters delivering local knowledge
+                        with international standards since 2005.
+                    </p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Company</h4>
+                        <ul class="footer-list">
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Our Team</a></li>
+                            <li><a href="#">Careers</a></li>
+                            <li><a href="#">News</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Services</h4>
+                        <ul class="footer-list">
+                            <li><a href="#">Property & Engineering</a></li>
+                            <li><a href="#">Financial Lines</a></li>
+                            <li><a href="#">Energy & Government</a></li>
+                            <li><a href="#">HIRU - Hospitality</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Locations</h4>
+                        <ul class="footer-list">
+                            <li><a href="#">Miami (HQ)</a></li>
+                            <li><a href="#">Mexico City</a></li>
+                            <li><a href="#">Bogotá</a></li>
+                            <li><a href="#">View All</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4 class="footer-heading">Legal</h4>
+                        <ul class="footer-list">
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Legal Notice</a></li>
+                            <li><a href="#">Security Policy</a></li>
+                            <li><a href="#">Cookie Settings</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p class="copyright">
+                    &copy; 2026 R&G Espinosa International Adjusters. All rights reserved.
+                </p>
+                <div class="footer-certs">
+                    <span>ISO 27001</span>
+                    <span>CILA</span>
+                    <span>AICLA</span>
+                    <span>IBA</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

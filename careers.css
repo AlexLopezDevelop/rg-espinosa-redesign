@@ -1,0 +1,415 @@
+/* ============================================
+   CAREERS PAGE STYLES
+   R&G Espinosa
+   ============================================ */
+
+/* Why Section */
+.careers-why {
+    padding: var(--space-24) 0;
+    background: var(--color-white);
+}
+
+.careers-why-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 var(--space-6);
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-16);
+    align-items: center;
+}
+
+.careers-why-title {
+    font-size: var(--text-3xl);
+    font-weight: 800;
+    color: var(--color-navy);
+    margin-bottom: var(--space-6);
+}
+
+.careers-why-description {
+    font-size: var(--text-base);
+    color: var(--color-gray-600);
+    line-height: 1.7;
+    margin-bottom: var(--space-4);
+}
+
+.careers-image-placeholder {
+    aspect-ratio: 4/3;
+    background: linear-gradient(135deg, var(--color-gray-100) 0%, var(--color-gray-200) 100%);
+    border-radius: var(--radius-2xl);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+    color: var(--color-gray-400);
+    font-size: var(--text-sm);
+}
+
+/* Benefits Section */
+.careers-benefits {
+    padding: var(--space-24) 0;
+    background: var(--color-gray-50);
+}
+
+.careers-benefits-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 var(--space-6);
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-6);
+    margin-top: var(--space-12);
+}
+
+.benefit-card {
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-100);
+    border-radius: var(--radius-xl);
+    padding: var(--space-8);
+    text-align: center;
+    transition: all var(--transition-base);
+}
+
+.benefit-card:hover {
+    border-color: var(--color-gray-200);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+}
+
+.benefit-icon {
+    width: 64px;
+    height: 64px;
+    border-radius: var(--radius-xl);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto var(--space-5);
+}
+
+.benefit-icon.blue {
+    background: rgba(0, 78, 153, 0.1);
+    color: var(--color-blue);
+}
+
+.benefit-icon.cyan {
+    background: rgba(34, 169, 255, 0.1);
+    color: var(--color-cyan);
+}
+
+.benefit-icon.orange {
+    background: rgba(251, 133, 1, 0.1);
+    color: var(--color-orange);
+}
+
+.benefit-icon.gold {
+    background: rgba(255, 183, 3, 0.1);
+    color: var(--color-gold);
+}
+
+.benefit-title {
+    font-size: var(--text-lg);
+    font-weight: 700;
+    color: var(--color-navy);
+    margin-bottom: var(--space-2);
+}
+
+.benefit-description {
+    font-size: var(--text-sm);
+    color: var(--color-gray-600);
+    line-height: 1.6;
+}
+
+/* Positions Section */
+.careers-positions {
+    padding: var(--space-24) 0;
+    background: var(--color-white);
+}
+
+.careers-positions-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 var(--space-6);
+}
+
+.positions-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+    margin-top: var(--space-12);
+}
+
+.position-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-6);
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-100);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+    transition: all var(--transition-base);
+}
+
+.position-card:hover {
+    border-color: var(--color-gray-200);
+    box-shadow: var(--shadow-md);
+}
+
+.position-card-hiru {
+    border-color: var(--color-orange);
+    background: linear-gradient(135deg, #FFF8EB 0%, #FFFFFF 100%);
+}
+
+.position-info {
+    flex: 1;
+}
+
+.position-badge {
+    display: inline-block;
+    font-size: var(--text-xs);
+    font-weight: 600;
+    color: var(--color-white);
+    background: var(--color-orange);
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--radius-sm);
+    margin-bottom: var(--space-2);
+}
+
+.position-title {
+    font-size: var(--text-lg);
+    font-weight: 700;
+    color: var(--color-navy);
+    margin-bottom: var(--space-2);
+}
+
+.position-meta {
+    display: flex;
+    align-items: center;
+    gap: var(--space-4);
+    margin-bottom: var(--space-3);
+}
+
+.position-location {
+    display: flex;
+    align-items: center;
+    gap: var(--space-1);
+    font-size: var(--text-sm);
+    color: var(--color-gray-600);
+}
+
+.position-location svg {
+    color: var(--color-gray-400);
+}
+
+.position-type,
+.position-experience {
+    font-size: var(--text-xs);
+    color: var(--color-gray-500);
+    background: var(--color-gray-100);
+    padding: var(--space-1) var(--space-2);
+    border-radius: var(--radius-sm);
+}
+
+.position-description {
+    font-size: var(--text-sm);
+    color: var(--color-gray-600);
+    line-height: 1.6;
+}
+
+/* Apply Section */
+.careers-apply {
+    padding: var(--space-24) 0;
+    background: var(--color-gray-50);
+}
+
+.careers-apply-container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0 var(--space-6);
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: var(--space-16);
+}
+
+.apply-title {
+    font-size: var(--text-3xl);
+    font-weight: 800;
+    color: var(--color-navy);
+    margin-bottom: var(--space-4);
+}
+
+.apply-description {
+    font-size: var(--text-base);
+    color: var(--color-gray-600);
+    line-height: 1.7;
+    margin-bottom: var(--space-8);
+}
+
+.apply-process {
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-100);
+    border-radius: var(--radius-xl);
+    padding: var(--space-6);
+}
+
+.process-title {
+    font-size: var(--text-base);
+    font-weight: 700;
+    color: var(--color-navy);
+    margin-bottom: var(--space-4);
+}
+
+.process-steps-vertical {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-4);
+}
+
+.process-step-v {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-4);
+}
+
+.step-marker {
+    width: 32px;
+    height: 32px;
+    background: var(--gradient-blue);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--text-sm);
+    font-weight: 700;
+    color: var(--color-white);
+    flex-shrink: 0;
+}
+
+.step-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.step-name {
+    font-size: var(--text-sm);
+    font-weight: 600;
+    color: var(--color-navy);
+}
+
+.step-desc {
+    font-size: var(--text-xs);
+    color: var(--color-gray-500);
+}
+
+/* Apply Form */
+.apply-form-wrapper {
+    position: relative;
+}
+
+.apply-form-card {
+    background: var(--color-white);
+    border: 1px solid var(--color-gray-100);
+    border-radius: var(--radius-2xl);
+    padding: var(--space-10);
+    box-shadow: var(--shadow-lg);
+}
+
+.apply-form-title {
+    font-size: var(--text-xl);
+    font-weight: 700;
+    color: var(--color-navy);
+    margin-bottom: var(--space-2);
+}
+
+.apply-form-subtitle {
+    font-size: var(--text-sm);
+    color: var(--color-gray-600);
+    margin-bottom: var(--space-8);
+}
+
+.apply-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+}
+
+/* File Upload */
+.file-upload {
+    position: relative;
+}
+
+.file-upload input[type="file"] {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.file-upload-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-8);
+    border: 2px dashed var(--color-gray-300);
+    border-radius: var(--radius-lg);
+    background: var(--color-gray-50);
+    transition: all var(--transition-fast);
+}
+
+.file-upload:hover .file-upload-content {
+    border-color: var(--color-blue);
+    background: rgba(0, 78, 153, 0.05);
+}
+
+.file-upload-content svg {
+    color: var(--color-gray-400);
+}
+
+.file-upload-content span {
+    font-size: var(--text-sm);
+    color: var(--color-gray-600);
+}
+
+.file-types {
+    font-size: var(--text-xs) !important;
+    color: var(--color-gray-400) !important;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .careers-why-container {
+        grid-template-columns: 1fr;
+    }
+
+    .benefits-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .careers-apply-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 768px) {
+    .benefits-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .position-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .position-card .btn {
+        width: 100%;
+    }
+
+    .position-meta {
+        flex-wrap: wrap;
+    }
+}
